@@ -1,0 +1,43 @@
+.language-switcher {
+  display: flex;
+  gap: 8px;
+  background: none;
+  border: none;
+  padding: 0;
+  margin: 0;
+  cursor: pointer;
+  font-size: 0.9rem;
+  color: #333;
+}
+
+.language-switcher span {
+  padding: 4px 8px;
+  border-radius: 4px;
+  transition: all 0.2s ease;
+}
+
+.language-switcher .active {
+  background-color: #e67e22;
+  color: white;
+}
+
+.language-switcher .divider {
+  color: #ddd;
+  pointer-events: none;
+}
+
+/* RTL Support */
+[dir="rtl"] .language-switcher {
+  flex-direction: row-reverse;
+}
+
+/* Mobile Responsive */
+@media (max-width: 768px) {
+  .language-switcher {
+    font-size: 0.85rem;
+  }
+  
+  .language-switcher span {
+    padding: 3px 6px;
+  }
+}
